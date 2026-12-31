@@ -1,5 +1,7 @@
 # ln-pay-local
 
+> **This program now lives in [actionstate `examples/ard/ln-pay-local/`](https://github.com/action-state-group/actionstate/tree/main/examples/ard/ln-pay-local).** This repository is kept for the demo versions that pinned it.
+
 A small command-line program that makes and pays Lightning invoices between two local
 [Lexe](https://lexe.app) wallets. It needs no node of your own and no mesh-llm. It exists so a demo can run a real
 payment on one machine; it is also a usable example of the Lexe Rust SDK.
